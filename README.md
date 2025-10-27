@@ -1,0 +1,2 @@
+# Sentence-Classification-using-Transformer-Models-BERT-based-
+This project uses a **Transformer-based model (e.g., BERT, DistilBERT)** to classify sentences into different categories such as *positive/negative*, *topic-based*, or *intent-based*.   The model is fine-tuned using the **Hugging Face Transformers** library and trained on a labeled text dataset for high-performance NLP classification. 
